@@ -1,0 +1,262 @@
+/* Tamoor Job Automation Plugin Public Styles */
+
+.tjap-jobs-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    color: #333;
+}
+
+/* Search Form */
+.tjap-search-form {
+    margin-bottom: 30px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.tjap-form-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tjap-search-form input[type="text"] {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    min-width: 200px;
+}
+
+/* Buttons */
+.tjap-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    border: none;
+    line-height: 1.5;
+}
+
+.tjap-btn-primary {
+    background-color: #0073aa;
+    color: #fff !important;
+}
+
+.tjap-btn-primary:hover {
+    background-color: #005177;
+}
+
+.tjap-btn-clear {
+    background-color: #e0e0e0;
+    color: #333 !important;
+}
+
+.tjap-btn-clear:hover {
+    background-color: #ccc;
+}
+
+.tjap-btn-apply {
+    background-color: #28a745;
+    color: #fff !important;
+    width: 100%;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.tjap-btn-apply:hover {
+    background-color: #218838;
+}
+
+.tjap-btn-view {
+    background-color: #f1f1f1;
+    color: #333 !important;
+    border: 1px solid #ddd;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.tjap-btn-view:hover {
+    background-color: #e2e2e2;
+}
+
+.tjap-btn-disabled {
+    background-color: #d6d6d6;
+    color: #888 !important;
+    width: 100%;
+    margin-bottom: 10px;
+    cursor: not-allowed;
+    box-sizing: border-box;
+}
+
+/* Grid */
+.tjap-jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.tjap-job-card {
+    background: #fff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.tjap-job-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.tjap-job-logo {
+    margin-bottom: 15px;
+    text-align: center;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tjap-job-logo img {
+    max-height: 80px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.tjap-no-logo .dashicons {
+    font-size: 60px;
+    width: 60px;
+    height: 60px;
+    color: #ccc;
+}
+
+.tjap-job-content {
+    flex-grow: 1;
+}
+
+.tjap-job-title {
+    margin: 0 0 15px 0;
+    font-size: 1.25rem;
+    line-height: 1.3;
+}
+
+.tjap-job-title a {
+    color: #222;
+    text-decoration: none;
+}
+
+.tjap-job-title a:hover {
+    color: #0073aa;
+    text-decoration: underline;
+}
+
+.tjap-job-meta-list {
+    margin-bottom: 20px;
+}
+
+.tjap-job-meta {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.tjap-job-meta strong {
+    color: #333;
+}
+
+.tjap-active strong {
+    color: #d32f2f;
+}
+
+.tjap-expired,
+.tjap-expired strong {
+    color: #999;
+}
+
+.tjap-job-actions {
+    margin-top: auto;
+    border-top: 1px solid #eaeaea;
+    padding-top: 15px;
+}
+
+/* Pagination */
+.tjap-pagination {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.tjap-pagination .page-numbers {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 4px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #0073aa;
+}
+
+.tjap-pagination .page-numbers.current,
+.tjap-pagination .page-numbers:hover {
+    background-color: #0073aa;
+    color: #fff;
+    border-color: #0073aa;
+}
+
+.tjap-no-jobs {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    color: #666;
+}
+
+/* News Ticker */
+.tjap-news-ticker-wrapper {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #1a2b4c;
+    color: #fff;
+    display: flex;
+    z-index: 99999;
+    font-family: inherit;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
+    align-items: center;
+}
+
+.tjap-news-ticker-label {
+    background: #d4af37;
+    color: #fff;
+    padding: 10px 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.tjap-news-ticker-content {
+    flex-grow: 1;
+    overflow: hidden;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.tjap-news-ticker-content marquee {
+    margin: 0;
+    padding: 0;
+    vertical-align: middle;
+}
